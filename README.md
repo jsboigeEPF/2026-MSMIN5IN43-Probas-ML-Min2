@@ -11,7 +11,7 @@ Le cours compte **8 séances** pour le groupe Min2, du **mercredi 28 octobre 202
 | Étape | Date |
 |---|---|
 | Première séance | Mercredi 28 octobre 2026 |
-| Dépôt de la Pull Request finale | 11 janvienr 2027 |
+| Dépôt de la Pull Request finale | 11 janvier 2027 |
 | Soutenance et démonstration | 12 janvier 2027 |
 
 ## Démarrage rapide
