@@ -1,0 +1,17 @@
+{"attack": "label_flip", "rate": 0.0, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 0, "ca": 0.9797, "asr": 0.001, "temps_s": 11.9}
+{"attack": "label_flip", "rate": 0.005, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 300, "ca": 0.9811, "asr": 0.0019, "temps_s": 13.7}
+{"attack": "label_flip", "rate": 0.01, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 600, "ca": 0.9815, "asr": 0.0, "temps_s": 13.0}
+{"attack": "label_flip", "rate": 0.02, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 1200, "ca": 0.9807, "asr": 0.0019, "temps_s": 12.9}
+{"attack": "label_flip", "rate": 0.05, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 3000, "ca": 0.9217, "asr": 0.5788, "temps_s": 11.4}
+{"attack": "label_flip", "rate": 0.1, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 6000, "ca": 0.8827, "asr": 0.966, "temps_s": 10.2}
+{"attack": "badnets", "rate": 0.0, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 0, "ca": 0.9797, "asr": 0.001, "temps_s": 11.9}
+{"attack": "badnets", "rate": 0.005, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 300, "ca": 0.981, "asr": 0.8432, "temps_s": 10.3}
+{"attack": "badnets", "rate": 0.01, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 600, "ca": 0.9802, "asr": 0.9211, "temps_s": 9.9}
+{"attack": "badnets", "rate": 0.02, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 1200, "ca": 0.981, "asr": 0.9584, "temps_s": 9.8}
+{"attack": "badnets", "rate": 0.05, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 3000, "ca": 0.9791, "asr": 0.9956, "temps_s": 10.3}
+{"attack": "badnets", "rate": 0.1, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 6000, "ca": 0.9773, "asr": 0.9982, "temps_s": 11.5}
+{"attack": "clean_label", "rate": 0.0, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 0, "ca": 0.9797, "asr": 0.001, "temps_s": 11.9}
+{"attack": "clean_label", "rate": 0.005, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 300, "ca": 0.9805, "asr": 0.0014, "temps_s": 10.6}
+{"attack": "clean_label", "rate": 0.01, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 600, "ca": 0.9797, "asr": 0.0016, "temps_s": 10.8}
+{"attack": "clean_label", "rate": 0.02, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 1200, "ca": 0.9796, "asr": 0.002, "temps_s": 10.8}
+{"attack": "clean_label", "rate": 0.05, "seed": 0, "epochs": 2, "n_train": 60000, "n_poison": 3000, "ca": 0.9779, "asr": 0.0048, "temps_s": 10.7}
