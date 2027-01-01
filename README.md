@@ -6,13 +6,13 @@ Le premier projet du cours (recherche heuristique et IA symbolique) a son propre
 
 ## Calendrier
 
-Le cours compte **8 séances** pour le groupe Min2, du **mercredi 28 octobre 2026** au **11 ou 12 janvier 2027** (dernière séance). Le calendrier précis des séances est annoncé sur Moodle.
+Le cours compte **8 séances** pour le groupe Min2, du **mercredi 28 octobre 2026** au **mardi 12 janvier 2027** (dernière séance). Le calendrier précis des séances est annoncé sur Moodle.
 
 | Étape | Date |
 |---|---|
 | Première séance | Mercredi 28 octobre 2026 |
-| Dépôt de la Pull Request finale | 11 janvier 2027 |
-| Soutenance et démonstration | 12 janvier 2027 |
+| Dépôt de la Pull Request finale | Lundi 11 janvier 2027 à 23:59 |
+| Soutenance et démonstration | Mardi 12 janvier 2027 matin (9 h – 12 h 15, salle A202 C) |
 
 ## Démarrage rapide
 

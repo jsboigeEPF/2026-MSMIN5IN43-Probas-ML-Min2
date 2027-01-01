@@ -15,7 +15,7 @@ Un groupe de plus de quatre personnes n'est pas autorisé sans accord explicite 
 
 ## Soutenance collégiale
 
-La soutenance a lieu **lors de la dernière séance du cours (11 ou 12 janvier 2027)** — date, horaire et salle à fixer et annoncés sur Moodle. Les pairs et l'enseignant évaluent chaque projet sur les mêmes quatre critères, chacun noté de 0 à 10.
+La soutenance a lieu **lors de la dernière séance du cours (mardi 12 janvier 2027, 9 h – 12 h 15, salle A202 C)**. Les pairs et l'enseignant évaluent chaque projet sur les mêmes quatre critères, chacun noté de 0 à 10.
 
 | Critère | Ce qui est évalué |
 |---|---|
@@ -51,4 +51,4 @@ La difficulté affichée dans le catalogue indique l'ampleur technique du sujet,
 
 ## Remise
 
-La Pull Request finale doit être ouverte au plus tard **à la date limite annoncée sur Moodle** *(emplacement réservé : JJ/MM/AAAA à HH:MM — à fixer)*, avant la soutenance. Le contenu évalué est celui de la PR à cette échéance. Les corrections ultérieures doivent être clairement identifiées.
+La Pull Request finale doit être ouverte au plus tard **le lundi 11 janvier 2027 à 23:59**, avant la soutenance. Le contenu évalué est celui de la PR à cette échéance. Les corrections ultérieures doivent être clairement identifiées.

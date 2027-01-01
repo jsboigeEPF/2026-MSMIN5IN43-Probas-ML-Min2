@@ -73,7 +73,7 @@ La PR publique identifie les membres uniquement par leurs comptes GitHub (`@pseu
 
 La PR est obligatoire : un lien vers un dépôt externe, un fichier envoyé séparément ou un push direct ne constitue pas une remise.
 
-**Date limite : date à fixer** *(emplacement réservé — sera annoncée sur Moodle et reportée dans ce guide)*.
+**Date limite : lundi 11 janvier 2027 à 23:59.**
 
 ## 7. Préparer la soutenance
 
