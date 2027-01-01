@@ -89,7 +89,7 @@ Un réseau classique donne la même confiance pour une donnée hors distribution
 Le processus gaussien régresse avec une incertitude analytique et un noyau qui encode la structure attendue ; l'optimisation bayésienne l'utilise pour optimiser une fonction coûteuse. Le groupe maîtrise les deux étages : régression GP, puis boucle d'acquisition sur une tâche réelle coûteuse.
 - **Objectifs** : régression GP avec 3 noyaux comparés sur données bruitées (spatiales ou séries) ; effet des hyperparamètres du noyau (longueur d'échelle) visualisé ; optimisation bayésienne (EI, UCB) des hyperparamètres d'un modèle ML comparée à la recherche aléatoire et à la grille, budget d'évaluations fixé ; analyse du choix du noyau sur la convergence.
 - **Technologies clés** : Python, scikit-learn (GP) ou GPyTorch, Optuna en comparaison.
-- **CoursIA** : [Infer-15-Sparse-Gaussian-Process](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Infer/Infer-15-Sparse-Gaussian-Process.ipynb) · [App-18-HyperparameterTuning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-18-HyperparameterTuning-Python.ipynb)
+- **CoursIA** : [Infer-15-Sparse-Gaussian-Process-CSharp](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Infer/Infer-15-Sparse-Gaussian-Process-CSharp.ipynb) · [App-18-HyperparameterTuning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-18-HyperparameterTuning-Python.ipynb)
 - **Références** : Rasmussen & Williams, *Gaussian Processes for Machine Learning*, 2006 · Snoek, Larochelle & Adams, *Practical Bayesian Optimization of ML Hyperparameters*, NeurIPS, 2012.
 
 ---
